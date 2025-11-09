@@ -1,0 +1,2405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devpuri Infra Pvt Ltd | Premium Real Estate Developers in Lucknow</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #1a5276;
+            --secondary: #d4ac0d;
+            --light: #f8f9fa;
+            --dark: #2c3e50;
+            --gray: #7f8c8d;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: #154360;
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background-color: var(--secondary);
+            color: var(--dark);
+        }
+        
+        .btn-secondary:hover {
+            background-color: #b7950b;
+        }
+        
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 3px;
+            background-color: var(--secondary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title p {
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            color: var(--primary);
+        }
+        
+        .logo span {
+            color: var(--secondary);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+        
+        nav ul li a.active {
+            color: var(--primary);
+        }
+        
+        nav ul li a.active::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            background-color: var(--primary);
+            bottom: -5px;
+            left: 0;
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1073&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 150px 0;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        
+        /* Features Section */
+        .features {
+            background-color: white;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .feature-card p {
+            color: var(--gray);
+        }
+        
+        /* Certificates Section */
+        .certificates-section {
+            background-color: var(--light);
+        }
+        
+        .certificates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .certificate-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .certificate-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .certificate-image {
+            height: 200px;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 3rem;
+        }
+        
+        .certificate-info {
+            padding: 20px;
+        }
+        
+        .certificate-info h3 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .certificate-info p {
+            color: var(--gray);
+            margin-bottom: 15px;
+        }
+        
+        /* Slider Section */
+        .slider-section {
+            background-color: var(--light);
+        }
+        
+        .slider-container {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .slider {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+        
+        .slide {
+            min-width: 100%;
+            height: 500px;
+            position: relative;
+        }
+        
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .slide-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+            color: white;
+            padding: 30px;
+        }
+        
+        .slide-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .slider-nav {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            padding: 0 20px;
+        }
+        
+        .slider-btn {
+            background-color: rgba(255, 255, 255, 0.7);
+            color: var(--primary);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        
+        .slider-btn:hover {
+            background-color: white;
+        }
+        
+        .slider-dots {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        
+        .dot {
+            width: 12px;
+            height: 12px;
+            background-color: #ddd;
+            border-radius: 50%;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        .dot.active {
+            background-color: var(--primary);
+        }
+        
+        /* About Section */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--gray);
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .project-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .project-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .project-card:hover .project-image img {
+            transform: scale(1.1);
+        }
+        
+        .project-info {
+            padding: 20px;
+        }
+        
+        .project-info h3 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .project-info p {
+            color: var(--gray);
+            margin-bottom: 15px;
+        }
+        
+        /* Plots Section */
+        .plots-section {
+            background-color: var(--light);
+        }
+        
+        .plots-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .plot-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .plot-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .plot-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .plot-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .plot-card:hover .plot-image img {
+            transform: scale(1.1);
+        }
+        
+        .plot-info {
+            padding: 20px;
+        }
+        
+        .plot-info h3 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .plot-info p {
+            color: var(--gray);
+            margin-bottom: 15px;
+        }
+        
+        .plot-details {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+        
+        .plot-detail-item {
+            text-align: center;
+        }
+        
+        .plot-detail-item .value {
+            font-weight: bold;
+            color: var(--primary);
+        }
+        
+        .plot-detail-item .label {
+            font-size: 0.8rem;
+            color: var(--gray);
+        }
+        
+        /* Project Detail Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 20px;
+        }
+        
+        .modal-content {
+            background-color: white;
+            max-width: 1000px;
+            margin: 50px auto;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .modal-header {
+            padding: 20px;
+            background-color: var(--primary);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .modal-header h2 {
+            font-size: 1.8rem;
+        }
+        
+        .close-modal {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        .modal-body {
+            padding: 30px;
+        }
+        
+        .project-detail-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .project-detail-gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        .project-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .detail-item {
+            background-color: var(--light);
+            padding: 15px;
+            border-radius: 8px;
+        }
+        
+        .detail-item h4 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .amenities-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .amenity-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .amenity-item i {
+            color: var(--secondary);
+            margin-right: 10px;
+        }
+        
+        .site-visit-info {
+            background-color: var(--light);
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        
+        .site-visit-info h4 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .site-visit-info p {
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+        
+        .site-visit-info .contact-highlight {
+            font-weight: bold;
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+        
+        /* Certificate Section in Modal */
+        .certificate-section {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: var(--light);
+            border-radius: 8px;
+        }
+        
+        .certificate-section h4 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .certificate-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .certificate-item {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .certificate-item i {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .certificate-item h5 {
+            color: var(--dark);
+            margin-bottom: 5px;
+        }
+        
+        .certificate-item p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        /* Additional Details Section */
+        .additional-details {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: var(--light);
+            border-radius: 8px;
+        }
+        
+        .additional-details h4 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .detail-card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .detail-card h5 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .detail-card ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .detail-card ul li {
+            margin-bottom: 8px;
+            color: var(--dark);
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .detail-card ul li:before {
+            content: "•";
+            color: var(--secondary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        /* Gallery Section */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            height: 250px;
+            position: relative;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        /* Contact Section */
+        .contact-container {
+            display: flex;
+            gap: 50px;
+        }
+        
+        .contact-info {
+            flex: 1;
+        }
+        
+        .contact-info h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .contact-details {
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .contact-icon {
+            background-color: var(--primary);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .contact-text h4 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+        
+        .contact-text p {
+            color: var(--gray);
+        }
+        
+        .contact-form {
+            flex: 1;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-col h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: var(--secondary);
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 2px;
+            background-color: var(--secondary);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-col p {
+            margin-bottom: 15px;
+            color: #bbb;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-col ul li a {
+            color: #bbb;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-col ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #bbb;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .about-content, .contact-container {
+                flex-direction: column;
+            }
+            
+            .about-image, .about-text, .contact-info, .contact-form {
+                width: 100%;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                flex-direction: column;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+                padding: 20px 0;
+            }
+            
+            nav ul.show {
+                display: flex;
+            }
+            
+            nav ul li {
+                margin: 0;
+                text-align: center;
+                padding: 10px 0;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .modal-content {
+                margin: 20px auto;
+            }
+            
+            .slide {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Devpuri <span>Infra</span></h1>
+            </div>
+            <div class="mobile-menu">☰</div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#plots">Plots</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h2>Crafting Dreams, Building Communities</h2>
+            <p>Devpuri Infra Pvt Ltd is a premier real estate developer in Lucknow committed to creating exceptional living spaces that blend luxury, comfort, and sustainability.</p>
+            <a href="#projects" class="btn">Explore Our Projects</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Devpuri Infra</h2>
+                <p>We are committed to excellence in every aspect of real estate development</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Premium Properties</h3>
+                    <p>Luxurious apartments, villas, and plots in prime locations across Lucknow.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Trusted Builder</h3>
+                    <p>18+ years of experience with 25+ successful projects delivered on time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Best Value</h3>
+                    <p>Competitive pricing with flexible payment plans and home loan assistance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Legal Assurance</h3>
+                    <p>All properties come with clear titles and complete legal documentation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Certifications</h2>
+                <p>Devpuri Infra is a fully certified and legally compliant real estate developer</p>
+            </div>
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>RERA Registered</h3>
+                        <p>Fully registered with Uttar Pradesh Real Estate Regulatory Authority (UP-RERA) ensuring transparency and legal compliance.</p>
+                        <p><strong>Registration No:</strong> UPRERAPRJ123456</p>
+                    </div>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>CREDAI Member</h3>
+                        <p>Active member of Confederation of Real Estate Developers' Associations of India, adhering to ethical business practices.</p>
+                        <p><strong>Membership ID:</strong> CREDAI/UP/789012</p>
+                    </div>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Green Building Certified</h3>
+                        <p>Committed to sustainable development with IGBC pre-certification for eco-friendly construction practices.</p>
+                        <p><strong>Certification:</strong> IGBC Green Homes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slider Section -->
+    <section class="slider-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Properties</h2>
+                <p>Explore our premium residential and commercial projects in Lucknow</p>
+            </div>
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Luxury Apartments">
+                        <div class="slide-content">
+                            <h3>Devpuri Heights</h3>
+                            <p>Luxury apartments in Gomti Nagar with premium amenities</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Residential Plots">
+                        <div class="slide-content">
+                            <h3>Devpuri Green Valley</h3>
+                            <p>Premium residential plots in the developing area of Shaheed Path</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Commercial Complex">
+                        <div class="slide-content">
+                            <h3>Devpuri Business Hub</h3>
+                            <p>State-of-the-art commercial complex in Alambagh</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Luxury Villas">
+                        <div class="slide-content">
+                            <h3>Devpuri Villas</h3>
+                            <p>Spacious and elegant villas with private gardens in Hazratganj</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Us</h2>
+                <p>Learn about our journey, values, and commitment to excellence in real estate development.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Creating Landmarks in Lucknow Since 2005</h3>
+                    <p>Devpuri Infra Pvt Ltd was founded with a vision to transform the real estate landscape of Lucknow by creating innovative, sustainable, and luxurious living spaces. Over the years, we have established ourselves as a trusted name in the industry, known for our commitment to quality and customer satisfaction.</p>
+                    <p>Our team of experienced professionals works tirelessly to ensure that every project we undertake exceeds expectations. From conceptualization to completion, we pay attention to every detail to deliver homes that are not just structures, but spaces where memories are made.</p>
+                    <p>We believe in building communities, not just buildings. Our projects are designed to foster connections, promote well-being, and enhance the quality of life for our residents in the beautiful city of Lucknow.</p>
+                    <a href="#contact" class="btn">Get In Touch</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Devpuri Infra Office">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" style="background-color: #f8f9fa;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Projects</h2>
+                <p>Discover our portfolio of exceptional residential and commercial properties in Lucknow.</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-project="devpuri-heights">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80" alt="Luxury Apartments">
+                    </div>
+                    <div class="project-info">
+                        <h3>Devpuri Heights</h3>
+                        <p>Luxury residential apartments in Gomti Nagar with premium amenities and stunning views.</p>
+                        <a href="#" class="btn btn-secondary view-project">View Details</a>
+                    </div>
+                </div>
+                <div class="project-card" data-project="devpuri-villas">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Modern Villas">
+                    </div>
+                    <div class="project-info">
+                        <h3>Devpuri Villas</h3>
+                        <p>Spacious and elegant villas with private gardens in a gated community in Hazratganj.</p>
+                        <a href="#" class="btn btn-secondary view-project">View Details</a>
+                    </div>
+                </div>
+                <div class="project-card" data-project="devpuri-business-hub">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Commercial Complex">
+                    </div>
+                    <div class="project-info">
+                        <h3>Devpuri Business Hub</h3>
+                        <p>State-of-the-art commercial complex with premium office spaces in Alambagh.</p>
+                        <a href="#" class="btn btn-secondary view-project">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plots Section -->
+    <section id="plots" class="plots-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Residential Plots</h2>
+                <p>Invest in premium residential plots in developing areas of Lucknow with high appreciation potential.</p>
+            </div>
+            <div class="plots-grid">
+                <div class="plot-card" data-project="devpuri-green-valley">
+                    <div class="plot-image">
+                        <img src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Residential Plots">
+                    </div>
+                    <div class="plot-info">
+                        <h3>Devpuri Green Valley</h3>
+                        <p>Premium residential plots in the developing area of Shaheed Path with excellent connectivity.</p>
+                        <div class="plot-details">
+                            <div class="plot-detail-item">
+                                <div class="value">1200-2400</div>
+                                <div class="label">Plot Size (sq.yd.)</div>
+                            </div>
+                            <div class="plot-detail-item">
+                                <div class="value">₹ 4500</div>
+                                <div class="label">Price (per sq.yd.)</div>
+                            </div>
+                            <div class="plot-detail-item">
+                                <div class="value">150</div>
+                                <div class="label">Plots Available</div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-secondary view-project">View Details</a>
+                    </div>
+                </div>
+                <div class="plot-card" data-project="devpuri-nature-estate">
+                    <div class="plot-image">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1160&q=80" alt="Residential Plots">
+                    </div>
+                    <div class="plot-info">
+                        <h3>Devpuri Nature Estate</h3>
+                        <p>Eco-friendly plotted development near Amausi Airport with green spaces and modern amenities.</p>
+                        <div class="plot-details">
+                            <div class="plot-detail-item">
+                                <div class="value">1000-2000</div>
+                                <div class="label">Plot Size (sq.yd.)</div>
+                            </div>
+                            <div class="plot-detail-item">
+                                <div class="value">₹ 3800</div>
+                                <div class="label">Price (per sq.yd.)</div>
+                            </div>
+                            <div class="plot-detail-item">
+                                <div class="value">80</div>
+                                <div class="label">Plots Available</div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-secondary view-project">View Details</a>
+                    </div>
+                </div>
+                <div class="plot-card" data-project="devpuri-lakeview">
+                    <div class="plot-image">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1174&q=80" alt="Residential Plots">
+                    </div>
+                    <div class="plot-info">
+                        <h3>Devpuri Lakeview</h3>
+                        <p>Luxury plots with lake views in the premium locality of Gomti Nagar Extension.</p>
+                        <div class="plot-details">
+                            <div class="plot-detail-item">
+                                <div class="value">1500-3000</div>
+                                <div class="label">Plot Size (sq.yd.)</div>
+                            </div>
+                            <div class="plot-detail-item">
+                                <div class="value">₹ 6500</div>
+                                <div class="label">Price (per sq.yd.)</div>
+                            </div>
+                            <div class="plot-detail-item">
+                                <div class="value">40</div>
+                                <div class="label">Plots Available</div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-secondary view-project">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Detail Modals -->
+    <!-- Devpuri Heights Modal -->
+    <div id="devpuri-heights-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Devpuri Heights</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="project-detail-gallery">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80" alt="Devpuri Heights">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1153&q=80" alt="Living Area">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Kitchen">
+                    <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Bedroom">
+                </div>
+                
+                <p>Devpuri Heights is a premium residential project located in the heart of Gomti Nagar, Lucknow. This luxurious high-rise offers 2, 3, and 4 BHK apartments with world-class amenities and breathtaking views of the city.</p>
+                
+                <div class="project-details">
+                    <div class="detail-item">
+                        <h4>Project Details</h4>
+                        <p><strong>Location:</strong> Gomti Nagar, Lucknow</p>
+                        <p><strong>Type:</strong> Residential Apartments</p>
+                        <p><strong>Total Units:</strong> 120</p>
+                        <p><strong>Status:</strong> Ready to Move</p>
+                        <p><strong>RERA Registration:</strong> UPRERAPRJ123456</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Configuration</h4>
+                        <p>2 BHK (1200-1400 sq.ft.)</p>
+                        <p>3 BHK (1600-1800 sq.ft.)</p>
+                        <p>4 BHK (2100-2400 sq.ft.)</p>
+                        <p>Duplex (2800-3200 sq.ft.)</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Pricing & Payment</h4>
+                        <p>Starting from ₹75 Lakhs</p>
+                        <p>Flexible Payment Plans</p>
+                        <p>Home Loans Assistance</p>
+                        <p>Registration Included</p>
+                    </div>
+                </div>
+                
+                <h4>Amenities</h4>
+                <div class="amenities-list">
+                    <div class="amenity-item">
+                        <i class="fas fa-swimming-pool"></i>
+                        <span>Swimming Pool</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>Fitness Center</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-tree"></i>
+                        <span>Landscaped Gardens</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>24/7 Security</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Children's Play Area</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-parking"></i>
+                        <span>Ample Parking</span>
+                    </div>
+                </div>
+                
+                <div class="additional-details">
+                    <h4>Additional Information</h4>
+                    <div class="details-grid">
+                        <div class="detail-card">
+                            <h5>Construction Details</h5>
+                            <ul>
+                                <li>RCC framed structure with earthquake-resistant design</li>
+                                <li>Premium quality materials and finishes</li>
+                                <li>Energy-efficient lighting and fixtures</li>
+                                <li>Waterproofing and termite treatment</li>
+                            </ul>
+                        </div>
+                        <div class="detail-card">
+                            <h5>Location Advantages</h5>
+                            <ul>
+                                <li>5 minutes from Gomti Riverfront</li>
+                                <li>10 minutes from Phoenix United Mall</li>
+                                <li>15 minutes from Lucknow Airport</li>
+                                <li>Walking distance to schools and hospitals</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certificate-section">
+                    <h4>Legal Certifications</h4>
+                    <div class="certificate-list">
+                        <div class="certificate-item">
+                            <i class="fas fa-file-contract"></i>
+                            <h5>RERA Registered</h5>
+                            <p>UPRERAPRJ123456</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-building"></i>
+                            <h5>Building Approval</h5>
+                            <p>LDA Approved</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-tint"></i>
+                            <h5>Water Connection</h5>
+                            <p>Jal Nigam Approved</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-bolt"></i>
+                            <h5>Power Supply</h5>
+                            <p>PVVNL Approved</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="site-visit-info">
+                    <h4>Schedule a Site Visit</h4>
+                    <p>Contact us to schedule a personalized site visit:</p>
+                    <p class="contact-highlight"><i class="fas fa-phone"></i> 7607742455</p>
+                    <p class="contact-highlight"><i class="fas fa-envelope"></i> info.devpuriinfra@gmail.com</p>
+                    <p>Our representative will guide you through the property and answer all your queries.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Devpuri Villas Modal -->
+    <div id="devpuri-villas-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Devpuri Villas</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="project-detail-gallery">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Devpuri Villas">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Bathroom">
+                    <img src="https://images.unsplash.com/photo-1600585154340-6f2c0a6eeeb7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Swimming Pool">
+                    <img src="https://images.unsplash.com/photo-1600607688966-9c3dc53c1302?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Gym">
+                </div>
+                
+                <p>Devpuri Villas offers luxurious independent villas in a secure gated community in Hazratganj, Lucknow. Each villa is designed with modern architecture and comes with private gardens and premium finishes.</p>
+                
+                <div class="project-details">
+                    <div class="detail-item">
+                        <h4>Project Details</h4>
+                        <p><strong>Location:</strong> Hazratganj, Lucknow</p>
+                        <p><strong>Type:</strong> Independent Villas</p>
+                        <p><strong>Total Units:</strong> 50</p>
+                        <p><strong>Status:</strong> Under Construction</p>
+                        <p><strong>RERA Registration:</strong> UPRERAPRJ234567</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Configuration</h4>
+                        <p>3 BHK (2200-2500 sq.ft.)</p>
+                        <p>4 BHK (2800-3200 sq.ft.)</p>
+                        <p>5 BHK (3500-4000 sq.ft.)</p>
+                        <p>Customizable Plans Available</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Pricing & Payment</h4>
+                        <p>Starting from ₹1.2 Crores</p>
+                        <p>Flexible Payment Plans</p>
+                        <p>Possession in 2024</p>
+                        <p>Home Loan Assistance</p>
+                    </div>
+                </div>
+                
+                <h4>Amenities</h4>
+                <div class="amenities-list">
+                    <div class="amenity-item">
+                        <i class="fas fa-swimming-pool"></i>
+                        <span>Infinity Pool</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>Clubhouse & Gym</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-tree"></i>
+                        <span>Private Gardens</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Gated Community</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-basketball-ball"></i>
+                        <span>Sports Facilities</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-parking"></i>
+                        <span>Multi-level Parking</span>
+                    </div>
+                </div>
+                
+                <div class="additional-details">
+                    <h4>Additional Information</h4>
+                    <div class="details-grid">
+                        <div class="detail-card">
+                            <h5>Villa Features</h5>
+                            <ul>
+                                <li>Italian marble flooring in living areas</li>
+                                <li>Modular kitchens with premium appliances</li>
+                                <li>Spacious bedrooms with walk-in closets</li>
+                                <li>Landscaped private gardens</li>
+                            </ul>
+                        </div>
+                        <div class="detail-card">
+                            <h5>Location Advantages</h5>
+                            <ul>
+                                <li>Prime location in Hazratganj</li>
+                                <li>5 minutes from shopping districts</li>
+                                <li>10 minutes from hospitals and schools</li>
+                                <li>Excellent connectivity to city center</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certificate-section">
+                    <h4>Legal Certifications</h4>
+                    <div class="certificate-list">
+                        <div class="certificate-item">
+                            <i class="fas fa-file-contract"></i>
+                            <h5>RERA Registered</h5>
+                            <p>UPRERAPRJ234567</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-map"></i>
+                            <h5>Layout Approved</h5>
+                            <p>LDA Approved Layout</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-tint"></i>
+                            <h5>Water Supply</h5>
+                            <p>Jal Nigam Approved</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-bolt"></i>
+                            <h5>Power Supply</h5>
+                            <p>PVVNL Approved</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="site-visit-info">
+                    <h4>Schedule a Site Visit</h4>
+                    <p>Contact us to schedule a personalized site visit:</p>
+                    <p class="contact-highlight"><i class="fas fa-phone"></i> 7607742455</p>
+                    <p class="contact-highlight"><i class="fas fa-envelope"></i> info.devpuriinfra@gmail.com</p>
+                    <p>Our representative will guide you through the property and answer all your queries.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Devpuri Business Hub Modal -->
+    <div id="devpuri-business-hub-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Devpuri Business Hub</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="project-detail-gallery">
+                    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Devpuri Business Hub">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Office Space">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Conference Room">
+                    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Reception">
+                </div>
+                
+                <p>Devpuri Business Hub is a state-of-the-art commercial complex in Alambagh, Lucknow, offering premium office spaces, retail outlets, and business facilities. Strategically located with excellent connectivity, it's the perfect address for growing businesses.</p>
+                
+                <div class="project-details">
+                    <div class="detail-item">
+                        <h4>Project Details</h4>
+                        <p><strong>Location:</strong> Alambagh, Lucknow</p>
+                        <p><strong>Type:</strong> Commercial Complex</p>
+                        <p><strong>Total Area:</strong> 2,00,000 sq.ft.</p>
+                        <p><strong>Status:</strong> Ready to Move</p>
+                        <p><strong>RERA Registration:</strong> UPRERAPRJ345678</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Spaces Available</h4>
+                        <p>Office Spaces (500-5000 sq.ft.)</p>
+                        <p>Retail Outlets (200-2000 sq.ft.)</p>
+                        <p>Food Court Stalls</p>
+                        <p>Conference Facilities</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Pricing & Leasing</h4>
+                        <p>Office: ₹8,000/sq.ft.</p>
+                        <p>Retail: ₹12,000/sq.ft.</p>
+                        <p>Lease Options Available</p>
+                        <p>Customization Possible</p>
+                    </div>
+                </div>
+                
+                <h4>Facilities</h4>
+                <div class="amenities-list">
+                    <div class="amenity-item">
+                        <i class="fas fa-wifi"></i>
+                        <span>High-Speed Internet</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-car"></i>
+                        <span>Ample Parking</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-utensils"></i>
+                        <span>Food Court</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>24/7 Security</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-snowflake"></i>
+                        <span>Central AC</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-bolt"></i>
+                        <span>Power Backup</span>
+                    </div>
+                </div>
+                
+                <div class="additional-details">
+                    <h4>Additional Information</h4>
+                    <div class="details-grid">
+                        <div class="detail-card">
+                            <h5>Business Advantages</h5>
+                            <ul>
+                                <li>Prime commercial location in Alambagh</li>
+                                <li>Excellent visibility and accessibility</li>
+                                <li>Modern infrastructure and facilities</li>
+                                <li>Dedicated business support services</li>
+                            </ul>
+                        </div>
+                        <div class="detail-card">
+                            <h5>Connectivity</h5>
+                            <ul>
+                                <li>5 minutes from Alambagh Bus Stand</li>
+                                <li>10 minutes from Lucknow Railway Station</li>
+                                <li>15 minutes from Airport</li>
+                                <li>Easy access to major highways</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certificate-section">
+                    <h4>Legal Certifications</h4>
+                    <div class="certificate-list">
+                        <div class="certificate-item">
+                            <i class="fas fa-file-contract"></i>
+                            <h5>RERA Registered</h5>
+                            <p>UPRERAPRJ345678</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-building"></i>
+                            <h5>Commercial Approval</h5>
+                            <p>LDA Commercial Complex</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-fire-extinguisher"></i>
+                            <h5>Fire Safety</h5>
+                            <p>Fire Department Approved</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-truck-loading"></i>
+                            <h5>Loading Facilities</h5>
+                            <p>Goods Lift Available</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="site-visit-info">
+                    <h4>Schedule a Site Visit</h4>
+                    <p>Contact us to schedule a personalized site visit:</p>
+                    <p class="contact-highlight"><i class="fas fa-phone"></i> 7607742455</p>
+                    <p class="contact-highlight"><i class="fas fa-envelope"></i> info.devpuriinfra@gmail.com</p>
+                    <p>Our representative will guide you through the property and answer all your queries.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Devpuri Green Valley Modal -->
+    <div id="devpuri-green-valley-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Devpuri Green Valley</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="project-detail-gallery">
+                    <img src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Devpuri Green Valley">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1160&q=80" alt="Plots Layout">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1174&q=80" alt="Green Spaces">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1153&q=80" alt="Community Area">
+                </div>
+                
+                <p>Devpuri Green Valley is a premium plotted development in the rapidly developing area of Shaheed Path, Lucknow. With excellent connectivity to major landmarks and thoughtfully designed infrastructure, it offers the perfect opportunity to build your dream home.</p>
+                
+                <div class="project-details">
+                    <div class="detail-item">
+                        <h4>Project Details</h4>
+                        <p><strong>Location:</strong> Shaheed Path, Lucknow</p>
+                        <p><strong>Type:</strong> Residential Plots</p>
+                        <p><strong>Total Plots:</strong> 150</p>
+                        <p><strong>Status:</strong> Ongoing</p>
+                        <p><strong>RERA Registration:</strong> UPRERAPRJ789012</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Plot Sizes</h4>
+                        <p>1200 sq.yd. (40 plots)</p>
+                        <p>1800 sq.yd. (60 plots)</p>
+                        <p>2400 sq.yd. (50 plots)</p>
+                        <p>Corner Plots Available</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Pricing & Payment</h4>
+                        <p>₹4,500 per sq.yd.</p>
+                        <p>Flexible Payment Plans</p>
+                        <p>Registration Assistance</p>
+                        <p>Home Loan Tie-ups Available</p>
+                    </div>
+                </div>
+                
+                <h4>Features</h4>
+                <div class="amenities-list">
+                    <div class="amenity-item">
+                        <i class="fas fa-road"></i>
+                        <span>Wide Blacktop Roads</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-tint"></i>
+                        <span>Water Supply System</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-bolt"></i>
+                        <span>Underground Electrification</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Gated Community</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-tree"></i>
+                        <span>Landscaped Parks</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Children's Play Area</span>
+                    </div>
+                </div>
+                
+                <div class="additional-details">
+                    <h4>Additional Information</h4>
+                    <div class="details-grid">
+                        <div class="detail-card">
+                            <h5>Development Features</h5>
+                            <ul>
+                                <li>Wide 60-feet main roads</li>
+                                <li>Underground electricity cables</li>
+                                <li>Storm water drainage system</li>
+                                <li>Street lighting with LED lights</li>
+                            </ul>
+                        </div>
+                        <div class="detail-card">
+                            <h5>Location Advantages</h5>
+                            <ul>
+                                <li>Prime location on Shaheed Path</li>
+                                <li>10 minutes from IT City</li>
+                                <li>15 minutes from Airport</li>
+                                <li>Close to proposed metro station</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certificate-section">
+                    <h4>Legal Certifications</h4>
+                    <div class="certificate-list">
+                        <div class="certificate-item">
+                            <i class="fas fa-file-contract"></i>
+                            <h5>RERA Registered</h5>
+                            <p>UPRERAPRJ789012</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-map"></i>
+                            <h5>Layout Approved</h5>
+                            <p>LDA Approved Layout</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-tint"></i>
+                            <h5>Water Connection</h5>
+                            <p>Jal Nigam Approved</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-bolt"></i>
+                            <h5>Power Supply</h5>
+                            <p>PVVNL Approved</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="site-visit-info">
+                    <h4>Schedule a Site Visit</h4>
+                    <p>Contact us to schedule a personalized site visit:</p>
+                    <p class="contact-highlight"><i class="fas fa-phone"></i> 7607742455</p>
+                    <p class="contact-highlight"><i class="fas fa-envelope"></i> info.devpuriinfra@gmail.com</p>
+                    <p>Our representative will guide you through the property and answer all your queries.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Devpuri Nature Estate Modal -->
+    <div id="devpuri-nature-estate-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Devpuri Nature Estate</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="project-detail-gallery">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1160&q=80" alt="Devpuri Nature Estate">
+                    <img src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Eco-friendly Features">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1174&q=80" alt="Green Spaces">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1153&q=80" alt="Community Area">
+                </div>
+                
+                <p>Devpuri Nature Estate is an eco-friendly plotted development near Amausi Airport, Lucknow. Designed with sustainability in mind, this project offers a perfect blend of modern amenities and natural surroundings, creating a harmonious living environment.</p>
+                
+                <div class="project-details">
+                    <div class="detail-item">
+                        <h4>Project Details</h4>
+                        <p><strong>Location:</strong> Near Amausi Airport, Lucknow</p>
+                        <p><strong>Type:</strong> Eco-friendly Plots</p>
+                        <p><strong>Total Plots:</strong> 80</p>
+                        <p><strong>Status:</strong> Ongoing</p>
+                        <p><strong>RERA Registration:</strong> UPRERAPRJ345678</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Plot Sizes</h4>
+                        <p>1000 sq.yd. (25 plots)</p>
+                        <p>1500 sq.yd. (35 plots)</p>
+                        <p>2000 sq.yd. (20 plots)</p>
+                        <p>Premium Corner Plots</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Pricing & Payment</h4>
+                        <p>₹3,800 per sq.yd.</p>
+                        <p>Easy Installment Plans</p>
+                        <p>Special Discounts Available</p>
+                        <p>Bank Loan Assistance</p>
+                    </div>
+                </div>
+                
+                <h4>Eco-friendly Features</h4>
+                <div class="amenities-list">
+                    <div class="amenity-item">
+                        <i class="fas fa-solar-panel"></i>
+                        <span>Solar Street Lighting</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-recycle"></i>
+                        <span>Rainwater Harvesting</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-leaf"></i>
+                        <span>Green Belts & Parks</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-tree"></i>
+                        <span>Native Plant Species</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-water"></i>
+                        <span>Water Conservation Systems</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-bicycle"></i>
+                        <span>Bicycle Tracks</span>
+                    </div>
+                </div>
+                
+                <div class="additional-details">
+                    <h4>Additional Information</h4>
+                    <div class="details-grid">
+                        <div class="detail-card">
+                            <h5>Sustainable Features</h5>
+                            <ul>
+                                <li>Dedicated green zones and parks</li>
+                                <li>Waste management system</li>
+                                <li>Energy-efficient infrastructure</li>
+                                <li>Natural water conservation methods</li>
+                            </ul>
+                        </div>
+                        <div class="detail-card">
+                            <h5>Location Advantages</h5>
+                            <ul>
+                                <li>5 minutes from Amausi Airport</li>
+                                <li>10 minutes from IT City</li>
+                                <li>15 minutes from City Center</li>
+                                <li>Close to proposed metro extension</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certificate-section">
+                    <h4>Legal Certifications</h4>
+                    <div class="certificate-list">
+                        <div class="certificate-item">
+                            <i class="fas fa-file-contract"></i>
+                            <h5>RERA Registered</h5>
+                            <p>UPRERAPRJ345678</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-leaf"></i>
+                            <h5>Green Certification</h5>
+                            <p>IGBC Pre-Certified</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-map"></i>
+                            <h5>Layout Approved</h5>
+                            <p>LDA Approved Layout</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-tint"></i>
+                            <h5>Water Management</h5>
+                            <p>Jal Nigam Approved</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="site-visit-info">
+                    <h4>Schedule a Site Visit</h4>
+                    <p>Contact us to schedule a personalized site visit:</p>
+                    <p class="contact-highlight"><i class="fas fa-phone"></i> 7607742455</p>
+                    <p class="contact-highlight"><i class="fas fa-envelope"></i> info.devpuriinfra@gmail.com</p>
+                    <p>Our representative will guide you through the property and answer all your queries.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Devpuri Lakeview Modal -->
+    <div id="devpuri-lakeview-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Devpuri Lakeview</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="project-detail-gallery">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1174&q=80" alt="Devpuri Lakeview">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1160&q=80" alt="Lake View">
+                    <img src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Premium Plots">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1153&q=80" alt="Community Facilities">
+                </div>
+                
+                <p>Devpuri Lakeview offers luxury residential plots with breathtaking lake views in the premium locality of Gomti Nagar Extension. This exclusive development provides an unparalleled living experience with premium amenities and strategic location advantages.</p>
+                
+                <div class="project-details">
+                    <div class="detail-item">
+                        <h4>Project Details</h4>
+                        <p><strong>Location:</strong> Gomti Nagar Extension, Lucknow</p>
+                        <p><strong>Type:</strong> Luxury Residential Plots</p>
+                        <p><strong>Total Plots:</strong> 40</p>
+                        <p><strong>Status:</strong> Ongoing</p>
+                        <p><strong>RERA Registration:</strong> UPRERAPRJ901234</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Plot Sizes</h4>
+                        <p>1500 sq.yd. (15 plots)</p>
+                        <p>2000 sq.yd. (15 plots)</p>
+                        <p>3000 sq.yd. (10 plots)</p>
+                        <p>Lake-facing Premium Plots</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>Pricing & Payment</h4>
+                        <p>₹6,500 per sq.yd.</p>
+                        <p>Premium for Lake-facing Plots</p>
+                        <p>Limited Time Offers</p>
+                        <p>Flexible Payment Options</p>
+                    </div>
+                </div>
+                
+                <h4>Premium Features</h4>
+                <div class="amenities-list">
+                    <div class="amenity-item">
+                        <i class="fas fa-water"></i>
+                        <span>Natural Lake Views</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>24/7 Security & Surveillance</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-tree"></i>
+                        <span>Landscaped Waterfront</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-walking"></i>
+                        <span>Jogging & Cycling Tracks</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-umbrella-beach"></i>
+                        <span>Lakefront Promenade</span>
+                    </div>
+                    <div class="amenity-item">
+                        <i class="fas fa-parking"></i>
+                        <span>Visitor Parking Areas</span>
+                    </div>
+                </div>
+                
+                <div class="additional-details">
+                    <h4>Additional Information</h4>
+                    <div class="details-grid">
+                        <div class="detail-card">
+                            <h5>Exclusive Features</h5>
+                            <ul>
+                                <li>Direct access to lakefront</li>
+                                <li>Premium clubhouse facilities</li>
+                                <li>Landscaped gardens and parks</li>
+                                <li>Premium security systems</li>
+                            </ul>
+                        </div>
+                        <div class="detail-card">
+                            <h5>Location Advantages</h5>
+                            <ul>
+                                <li>Premium location in Gomti Nagar Extension</li>
+                                <li>Direct lakefront access</li>
+                                <li>10 minutes from city center</li>
+                                <li>Close to premium schools and hospitals</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certificate-section">
+                    <h4>Legal Certifications</h4>
+                    <div class="certificate-list">
+                        <div class="certificate-item">
+                            <i class="fas fa-file-contract"></i>
+                            <h5>RERA Registered</h5>
+                            <p>UPRERAPRJ901234</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-map"></i>
+                            <h5>Premium Location</h5>
+                            <p>Gomti Nagar Extension</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-tint"></i>
+                            <h5>Waterfront Approval</h5>
+                            <p>Lake Development Authority</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h5>Environmental Clearance</h5>
+                            <p>UPPCB Approved</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="site-visit-info">
+                    <h4>Schedule a Site Visit</h4>
+                    <p>Contact us to schedule a personalized site visit:</p>
+                    <p class="contact-highlight"><i class="fas fa-phone"></i> 7607742455</p>
+                    <p class="contact-highlight"><i class="fas fa-envelope"></i> info.devpuriinfra@gmail.com</p>
+                    <p>Our representative will guide you through the property and answer all your queries.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Photo Gallery</h2>
+                <p>Take a visual journey through our completed projects and ongoing developments in Lucknow.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1153&q=80" alt="Luxury Living Room">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Modern Kitchen">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Elegant Bedroom">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Luxury Bathroom">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600585154340-6f2c0a6eeeb7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Swimming Pool">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600607688966-9c3dc53c1302?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Gym Facility">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background-color: #f8f9fa;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for any inquiries or to schedule a site visit in Lucknow.</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h4>Our Office</h4>
+                                <p>Devpuri Infra Pvt Ltd<br>Vipul Khand 3, Gomti Nagar<br>Lucknow, Uttar Pradesh 226010</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h4>Phone Number</h4>
+                                <p>+91 76077 42455<br>+91 98765 43211</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-text">
+                                <h4>Email Address</h4>
+                                <p>info.devpuriinfra@gmail.com<br>sales@devpuriinfra.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Devpuri Infra</h3>
+                    <p>Creating exceptional living spaces in Lucknow that blend luxury, comfort, and sustainability since 2005.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#certificates">Certificates</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#plots">Plots</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Our Projects</h3>
+                    <ul>
+                        <li><a href="#" class="view-project" data-project="devpuri-heights">Devpuri Heights</a></li>
+                        <li><a href="#" class="view-project" data-project="devpuri-villas">Devpuri Villas</a></li>
+                        <li><a href="#" class="view-project" data-project="devpuri-business-hub">Devpuri Business Hub</a></li>
+                        <li><a href="#" class="view-project" data-project="devpuri-green-valley">Devpuri Green Valley</a></li>
+                        <li><a href="#" class="view-project" data-project="devpuri-nature-estate">Devpuri Nature Estate</a></li>
+                        <li><a href="#" class="view-project" data-project="devpuri-lakeview">Devpuri Lakeview</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <p>📍 Vipul Khand 3, Gomti Nagar, Lucknow, UP 226010</p>
+                    <p>📞 +91 76077 42455</p>
+                    <p>✉️ info.devpuriinfra@gmail.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Devpuri Infra Pvt Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            document.querySelector('nav ul').classList.toggle('show');
+        });
+
+        // Smooth Scrolling for Navigation Links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetSection.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu after clicking a link
+                document.querySelector('nav ul').classList.remove('show');
+                
+                // Update active link
+                document.querySelectorAll('nav a').forEach(link => {
+                    link.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+
+        // Contact Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+
+        // Update active navigation link on scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                
+                if (pageYOffset >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Project Detail Modal Functionality
+        document.querySelectorAll('.view-project').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                const projectId = this.closest('.project-card, .plot-card').getAttribute('data-project') || this.getAttribute('data-project');
+                const modal = document.getElementById(`${projectId}-modal`);
+                if (modal) {
+                    modal.style.display = 'block';
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+        });
+
+        document.querySelectorAll('.close-modal').forEach(button => {
+            button.addEventListener('click', function() {
+                const modal = this.closest('.modal');
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+        });
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(e) {
+            if (e.target.classList.contains('modal')) {
+                e.target.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Image Slider Functionality
+        const slider = document.querySelector('.slider');
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.querySelector('.prev-btn');
+        const nextBtn = document.querySelector('.next-btn');
+        const dots = document.querySelectorAll('.dot');
+        
+        let currentSlide = 0;
+        const slideCount = slides.length;
+        
+        function goToSlide(slideIndex) {
+            slider.style.transform = `translateX(-${slideIndex * 100}%)`;
+            currentSlide = slideIndex;
+            
+            // Update dots
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === slideIndex);
+            });
+        }
+        
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slideCount;
+            goToSlide(currentSlide);
+        }
+        
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + slideCount) % slideCount;
+            goToSlide(currentSlide);
+        }
+        
+        // Event listeners for slider buttons
+        nextBtn.addEventListener('click', nextSlide);
+        prevBtn.addEventListener('click', prevSlide);
+        
+        // Event listeners for dots
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => goToSlide(index));
+        });
+        
+        // Auto slide every 5 seconds
+        setInterval(nextSlide, 5000);
+    </script>
+</body>
+</html>
